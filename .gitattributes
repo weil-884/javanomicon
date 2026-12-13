@@ -1,0 +1,10 @@
+* text=auto
+
+# Build wrapper scripts must keep their native line endings.
+gradlew text eol=lf
+mvnw text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.jar binary
